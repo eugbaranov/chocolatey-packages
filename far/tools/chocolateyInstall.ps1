@@ -3,12 +3,12 @@
 $packageArgs = @{
     packageName    = $env:ChocolateyPackageName
     fileType       = 'msi'
-    url            = 'https://www.farmanager.com/files/Far30b6446.x86.20250301.msi'
-    url64bit       = 'https://www.farmanager.com/files/Far30b6446.x64.20250301.msi'
+    url            = 'https://www.farmanager.com/files/Far30b6767.x86.20261218.msi'
+    url64bit       = 'https://www.farmanager.com/files/Far30b6767.x64.20261218.msi'
     softwareName   = 'Far Manager*'
-    checksum       = '3c4f616c913908a721695d78c5ce26d08fb8781ebcfc59df593fa96dbd3c357b'
+    checksum       = 'a23db814c8c2bae84cca562bbc241477f7969ead9d060873c7c0f0d5921dfbed'
     checksumType   = 'sha256'
-    checksum64     = 'f8773eb81de11c55b5a4a6860442f14e49e094ba0400ae2e72ba2453a85e2ad6'
+    checksum64     = '8a061e31f218d138284bf539dd5075b258e979ed8696a119433c0cf1205220ae'
     checksumType64 = 'sha256'
     silentArgs     = '/qn /norestart'
     validExitCodes = @(0, 3010, 1641)
